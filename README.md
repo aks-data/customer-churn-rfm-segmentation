@@ -17,9 +17,9 @@ segmentation on an Online Retail dataset to identify customer churn risk and rev
 
 | Metric | Value |
 |---|---|
-| 💰 Total Revenue | ₹8.91M |
+| 💰 Total Revenue | 8.91M |
 | 👥 Active Customers | 4,000+ |
-| 💳 Avg Customer Spend | ₹2,050 |
+| 💳 Avg Customer Spend | 2,050 |
 | 🔁 Avg Purchase Frequency | 4.27 |
 
 ---
@@ -39,7 +39,7 @@ segmentation on an Online Retail dataset to identify customer churn risk and rev
 
 ## 💡 Business Insights
 
-- 🏆 **Champions** drive the majority of total revenue (~₹4M)
+- 🏆 **Champions** drive the majority of total revenue (~4M)
 - ⚠️ **At Risk customers** show high recency values — urgent retention needed
 - 💼 **Loyal customers** purchase frequently but spend less per order
 - 📣 **Retention campaigns** recommended for At Risk segment
